@@ -1,0 +1,320 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#2c3e50;
+padding:20px 8%;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1517849845537-4d257902454a") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:10px;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+margin-bottom:20px;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#ff9800;
+color:white;
+border:none;
+border-radius:5px;
+text-decoration:none;
+cursor:pointer;
+margin:5px;
+}
+
+.section{
+padding:120px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:35px;
+color:#2c3e50;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.contact-container{
+display:flex;
+gap:30px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:15px;
+flex:1;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+padding:12px;
+background:#2c3e50;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+z-index:2000;
+}
+
+.modal-content{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+width:300px;
+position:relative;
+}
+
+.close{
+position:absolute;
+top:10px;
+right:15px;
+font-size:25px;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+.contact-container{
+flex-direction:column;
+}
+
+}
+select{
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:16px;
+}
+
+#result{
+margin-top:40px;
+display:flex;
+justify-content:center;
+}
+
+#result .card{
+background:white;
+width:420px;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+line-height:2;
+}
+
+#result h2{
+text-align:center;
+margin-bottom:15px;
+color:#2c3e50;
+}
+
+.contact-form input[type="file"]{
+padding:10px;
+background:white;
+}
+
+.contact-form button:hover{
+background:#ff9800;
+transition:.3s;
+}
+
+@media(max-width:768px){
+
+#result .card{
+width:100%;
+}
+
+.contact-form{
+width:100%;
+}
+
+}
+#result .card{
+overflow-wrap:anywhere;
+}
+/* CRUD Page */
+
+#registrationList{
+margin-top:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+#registrationList .card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+#registrationList h3{
+color:#2c3e50;
+margin-bottom:10px;
+}
+
+#registrationList p{
+margin:8px 0;
+}
+
+#registrationList button{
+padding:10px 18px;
+margin:8px 5px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+color:white;
+font-size:15px;
+}
+
+#registrationList button:first-of-type{
+background:#f39c12;
+}
+
+#registrationList button:last-of-type{
+background:#e74c3c;
+}
+
+#registrationList button:hover{
+opacity:0.9;
+}

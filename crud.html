@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetCare CRUD</title>
+<link rel="stylesheet" href="petcare.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1 class="logo">PetCare</h1>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="registration.html">Register</a></li>
+<li><a href="crud.html">Manage Registrations</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="section">
+
+<h2 class="section-title">Pet Registration Manager</h2>
+
+<div class="contact-container">
+
+<form class="contact-form" id="registrationForm">
+
+<input type="text" id="owner" placeholder="Owner Name">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<select id="pet">
+<option value="">Select Pet</option>
+<option>Dog</option>
+<option>Cat</option>
+<option>Rabbit</option>
+<option>Bird</option>
+</select>
+
+<button type="submit">Add Registration</button>
+
+</form>
+
+</div>
+
+<h2 class="section-title">Registered Adopters</h2>
+
+<div id="registrationList"></div>
+
+</section>
+
+<script src="crud.js"></script>
+
+</body>
+</html>

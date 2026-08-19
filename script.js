@@ -22,6 +22,7 @@ async function registerUser() {
 
   document.getElementById("result").innerHTML = "Registration successful";
 }
+
 async function getRegistrations() {
   let response = await fetch("http://localhost:3001/registrations");
   let data = await response.json();
@@ -43,6 +44,7 @@ async function getRegistrations() {
     `;
   });
 }
+
 async function deleteRegistration(id) {
   await fetch("http://localhost:3001/registrations/" + id, {
     method: "DELETE"
@@ -50,6 +52,7 @@ async function deleteRegistration(id) {
 
   getRegistrations();
 }
+
 async function editRegistration(id) {
   let name = prompt("Enter new name:");
   let email = prompt("Enter new email:");
